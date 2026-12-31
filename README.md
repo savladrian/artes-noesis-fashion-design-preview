@@ -19,16 +19,16 @@ flowchart TD
   P --> F5["Retail & Production Assets"]
   F0 --> V1["Localized Print"]
   F0 --> V2["All-Over Print"]
-  classDef default fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef project fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef department fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef process fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef result fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef system fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef default fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef project fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef capability fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef department fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef tool fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef process fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef result fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef system fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
   linkStyle default stroke:#FF00A8,stroke-width:2px;
   end
   style BlackCanvas fill:#000000,stroke:#000000,filter:none;
@@ -48,16 +48,16 @@ flowchart LR
   C --> E[Prompt composition]
   D --> E
   E --> F[Text-to-image or image-to-image plan]
-  classDef default fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef project fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef department fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef process fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef result fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef system fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef default fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef project fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef capability fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef department fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef tool fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef process fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef result fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef system fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
   linkStyle default stroke:#FF00A8,stroke-width:2px;
   end
   style BlackCanvas fill:#000000,stroke:#000000,filter:none;
