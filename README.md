@@ -7,7 +7,9 @@ Apparel, surface graphics and product presentation with construction-aware visua
 ## Taxonomy map
 
 ```mermaid
+%%{init: {"themeCSS":""}}%%
 flowchart TD
+  subgraph BlackCanvas[" "]
   P["Altaparte · Fashion Design"]
   P --> F0["Surface Graphics & Print"]
   P --> F1["Apparel Design"]
@@ -28,6 +30,8 @@ flowchart TD
   classDef result fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
   classDef system fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
   linkStyle default stroke:#FF00A8,stroke-width:2px;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 The branches show creative families. The two leaves illustrate variants of the first family, not the complete catalog.
@@ -35,7 +39,9 @@ The branches show creative families. The two leaves illustrate variants of the f
 ## How the planned workflow is organized
 
 ```mermaid
+%%{init: {"themeCSS":""}}%%
 flowchart LR
+  subgraph BlackCanvas[" "]
   A[Project] --> B[Family & variant]
   B --> C[View & style]
   R[Optional reference image] --> D[Reference roles]
@@ -53,6 +59,8 @@ flowchart LR
   classDef result fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
   classDef system fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
   linkStyle default stroke:#FF00A8,stroke-width:2px;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 - **Text-to-image:** describe the creative intent and choose a family, variant, view and style.
